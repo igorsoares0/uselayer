@@ -53,11 +53,11 @@ export default function TermsPage() {
         assets themselves, or use them to build a competing template library.
       </p>
 
-      <h2>5. Collage Pro subscription</h2>
+      <h2>5. Layer Pro subscription</h2>
       <ul>
         <li>
           Some templates, frames, stickers and fonts are marked{" "}
-          <strong>Pro</strong> and require an active Collage Pro subscription.
+          <strong>Pro</strong> and require an active Layer Pro subscription.
           Everything else is free to use.
         </li>
         <li>
@@ -157,7 +157,8 @@ export default function TermsPage() {
 
       <h2>13. Contact</h2>
       <p>
-        {LEGAL.publisher}, {LEGAL.address} —{" "}
+        {LEGAL.publisher}
+        {LEGAL.address ? `, ${LEGAL.address}` : ""} —{" "}
         <a href={`mailto:${LEGAL.contactEmail}`}>{LEGAL.contactEmail}</a>. See
         also our <Link href="/privacy">Privacy Policy</Link>.
       </p>

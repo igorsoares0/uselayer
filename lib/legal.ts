@@ -2,24 +2,21 @@
 // who publishes the app, how to reach them, and when the current text took
 // effect. Both /privacy and /terms read from here so there is exactly one
 // place to edit before submitting to Google Play.
-//
-// Anything still marked FILL_IN renders as a loud placeholder on the public
-// page — Play reviewers read these pages, so an unfilled field is meant to be
-// impossible to miss.
-
-const FILL_IN = (what: string) => `[[ ${what} — edit lib/legal.ts ]]`;
 
 export const LEGAL = {
-  appName: "Collage Studio",
+  appName: "Layer",
   /// Play Console listing → App information. Also the LGPD "controlador".
-  publisher: FILL_IN("your legal name or company"),
+  publisher: "IS Dev",
   /// Shown on both pages and used as the Play Console support email.
-  contactEmail: FILL_IN("support email"),
-  /// Postal address. Required by Google Play's EU trader declaration (DSA)
-  /// and expected by LGPD/GDPR for a controller contact.
-  address: FILL_IN("postal address, city, country"),
+  contactEmail: "devforge4@gmail.com",
+  /// Postal address, or null to publish only the email as the contact channel.
+  /// Deliberately null: email alone is an adequate controller contact under
+  /// LGPD/GDPR. Note this does NOT cover Google Play's EU trader declaration
+  /// (DSA), which demands a full address and publishes it on the store
+  /// listing — that is filled in the Play Console, not here.
+  address: null as string | null,
   /// Whose law governs the Terms, and where disputes are heard.
-  jurisdiction: FILL_IN("country/state of jurisdiction, e.g. Brazil"),
+  jurisdiction: "Brazil",
   /// Bump whenever the text below changes materially.
   effectiveDate: "August 4, 2026",
   androidPackage: "studio.collage.collageapp",

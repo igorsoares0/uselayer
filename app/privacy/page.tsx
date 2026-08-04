@@ -55,7 +55,7 @@ export default function PrivacyPage() {
         device so the app works offline.
       </p>
 
-      <h3>Purchases (Collage Pro)</h3>
+      <h3>Purchases (Layer Pro)</h3>
       <p>
         Subscriptions are sold and charged by Google Play. We never see your
         card, billing address or Google account. To know whether your
@@ -158,8 +158,10 @@ export default function PrivacyPage() {
 
       <h2>Contact</h2>
       <p>
-        {LEGAL.publisher}, {LEGAL.address} —{" "}
-        <a href={`mailto:${LEGAL.contactEmail}`}>{LEGAL.contactEmail}</a>
+        {LEGAL.publisher}
+        {LEGAL.address ? `, ${LEGAL.address}` : ""} —{" "}
+        <a href={`mailto:${LEGAL.contactEmail}`}>{LEGAL.contactEmail}</a>. This
+        is the address for any privacy request, including access and deletion.
       </p>
     </LegalShell>
   );

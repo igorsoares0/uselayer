@@ -52,7 +52,8 @@ export default function LegalShell({
       <footer className="border-t border-outline">
         <div className="mx-auto w-full max-w-3xl px-6 py-10 text-sm text-muted">
           <p>
-            {LEGAL.publisher} · {LEGAL.address}
+            {LEGAL.publisher}
+            {LEGAL.address ? ` · ${LEGAL.address}` : ""}
           </p>
           <p className="mt-1">
             Questions:{" "}
