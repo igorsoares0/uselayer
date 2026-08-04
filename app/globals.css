@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* The app's "darkroom" tokens (collageapp/lib/src/theme.dart), so the site and
+   the product read as one thing: near-black neutral chrome, paper-white as the
+   single action accent, gold reserved for Pro. Keep them in sync by hand —
+   there is no shared package between a Flutter app and this site. */
+:root {
+  --background: #0d0d0f;
+  --foreground: #f4f4f6;
+  --surface: #18181c;
+  --surface-high: #232329;
+  --outline: #2e2e36;
+  --muted: #9a9aa3;
+  --accent: #e9e9ef;
+  --on-accent: #1b1b1f;
+  --gold: #e9c46a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-high: var(--surface-high);
+  --color-outline: var(--outline);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-gold: var(--gold);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
